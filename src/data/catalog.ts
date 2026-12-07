@@ -43,12 +43,12 @@ export interface ProductoBD {
 }
 
 export const ASSETS = {
-  logo: '/assets/aistudio/WhatsApp_Image_2026-12-03_at_6.37.22_PM_2c060fc3.jpeg',
-  fachada: '/assets/aistudio/local_externo_5eaccf27.jpeg',
-  mostrador: '/assets/aistudio/mostrador_6265773a.jpeg',
-  pasillo: '/assets/aistudio/pasillo_bcfb6028.jpeg',
-  mostrador1: '/assets/aistudio/mostrador_1_ea579d5b.jpeg',
-  mostrador2: '/assets/aistudio/mostrador_2_2281f1b9.jpeg',
+  logo: './assets/aistudio/WhatsApp_Image_2026-12-03_at_6.37.22_PM_2c060fc3.jpeg',
+  fachada: './assets/aistudio/local_externo_5eaccf27.jpeg',
+  mostrador: './assets/aistudio/mostrador_6265773a.jpeg',
+  pasillo: './assets/aistudio/pasillo_bcfb6028.jpeg',
+  mostrador1: './assets/aistudio/mostrador_1_ea579d5b.jpeg',
+  mostrador2: './assets/aistudio/mostrador_2_2281f1b9.jpeg',
 };
 
 export const FOTOS_LOCAL = [

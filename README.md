@@ -19,10 +19,14 @@ npm run dev
 
 Abre `http://localhost:3000`.
 
-## Cómo subir este proyecto a GitHub
+## Cómo subir este proyecto a GitHub y publicar el link
 
 1. **Desde Google AI Studio**: usa el botón de **Exportar / Guardar en GitHub** en la barra superior de AI Studio para conectar tu cuenta de GitHub y crear el repositorio automáticamente.
-2. **O desde tu terminal local** (si descargas el proyecto):
+2. **Publicar la página en GitHub Pages (gratis)**:
+   - Entra a tu repositorio en GitHub → **Settings** → **Pages**.
+   - En **Build and deployment → Source**, elige **GitHub Actions**.
+   - El flujo incluido en `.github/workflows/pages.yml` compilará y publicará el sitio en `https://TU_USUARIO.github.io/NOMBRE_DEL_REPO/`.
+3. **O desde tu terminal local** (si descargas el proyecto):
    ```bash
    git init
    git add .

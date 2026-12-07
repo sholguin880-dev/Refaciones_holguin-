@@ -533,6 +533,8 @@ export default function App() {
       <main>
         {/* ================= HERO ================= */}
         <section className="hero" id="inicio">
+          <img className="hero-bg" src={ASSETS.fachada} alt="" aria-hidden="true" />
+          <div className="hero-overlay" aria-hidden="true" />
           <div className="wrap">
             <img
               className="hero-logo"
