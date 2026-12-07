@@ -25,7 +25,7 @@ Abre `http://localhost:3000`.
 2. **Publicar la página en GitHub Pages (gratis)**:
    - Entra a tu repositorio en GitHub → **Settings** → **Pages**.
    - En **Build and deployment → Source**, elige **GitHub Actions**.
-   - El flujo incluido en `.github/workflows/pages.yml` compilará y publicará el sitio en `https://TU_USUARIO.github.io/NOMBRE_DEL_REPO/`.
+   - El flujo incluido en `.github/workflows/pages.yml` compilará y publicará el sitio en `https://sholguin880-dev.github.io/Refaciones_holguin-/`.
 3. **O desde tu terminal local** (si descargas el proyecto):
    ```bash
    git init
