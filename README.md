@@ -1,11 +1,33 @@
-<div align="center">
+# Refacciones Holguín | HLGN Refacciones
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Sitio web y catálogo interactivo de autopartes y refacciones automotrices para tractocamión, remolque, camioneta ligera y auto.
 
-  <h1>Built with AI Studio</h2>
+## Archivos incluidos
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Vista previa interactiva (React + Express)**: `src/`, `server.ts`, `index.html`
+- **Archivos originales HTML / PHP e imágenes**: `public/assets/aistudio/`
+  - `refacciones_92e748bc.html` (Página principal)
+  - `tienda_84174acc.php` (Catálogo PHP y endpoint de pedidos)
+  - Imágenes del local y logotipo HLGN (`*.jpeg`)
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Ejecutar en local
 
-</div>
+```bash
+npm install
+npm run dev
+```
+
+Abre `http://localhost:3000`.
+
+## Cómo subir este proyecto a GitHub
+
+1. **Desde Google AI Studio**: usa el botón de **Exportar / Guardar en GitHub** en la barra superior de AI Studio para conectar tu cuenta de GitHub y crear el repositorio automáticamente.
+2. **O desde tu terminal local** (si descargas el proyecto):
+   ```bash
+   git init
+   git add .
+   git commit -m "Primer commit: sitio web Refacciones Holguín"
+   git branch -M main
+   git remote add origin https://github.com/TU_USUARIO/refacciones-holguin.git
+   git push -u origin main
+   ```

@@ -1,0 +1,6 @@
+{
+  "name": "Refacciones Holguín | HLGN Refacciones",
+  "description": "Catálogo interactivo de autopartes y refacciones automotrices para camión, tractocamión, camioneta y auto. Cotiza por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
